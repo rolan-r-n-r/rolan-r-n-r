@@ -214,8 +214,8 @@ const LEVEL_FILL = {
   iy += 4;
   infoLine([["dim", "name       "], ["txt", "Rolan Lobo"]]);
   infoLine([["dim", "alias      "], ["grn", "RNR"]]);
-  infoLine([["dim", "role       "], ["txt", "Privacy Engineer"]]);
-  infoLine([["dim", "           "], ["txt", "Full-Stack Developer"]]);
+  infoLine([["dim", "role       "], ["txt", "Full-Stack, Systems"]]);
+  infoLine([["dim", "           "], ["txt", "& Security Developer"]]);
   infoLine([["dim", "status     "], ["grn pulse", "● "], ["grn", "ACTIVE"]]);
   infoLine([["dim", "clearance  "], ["ylw", "LEVEL 5"]]);
 
@@ -234,7 +234,7 @@ const LEVEL_FILL = {
     ["grn", "MongoDB"]
   ]);
   outLine([
-    ["mag", "  Electron "], ["dim", "• "],
+    ["mag", "  Tauri "], ["dim", "• "],
     ["cyn", "Docker "], ["dim", "• "],
     ["grn", "GitHub Actions "], ["dim", "• "],
     ["txt", "Linux "], ["dim", "• "],
