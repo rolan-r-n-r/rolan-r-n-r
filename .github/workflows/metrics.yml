@@ -2,14 +2,19 @@ name: Terminal Profile
 
 on:
   schedule:
-    - cron: "17 0 * * *"
+    - cron: "23 19 * * *"
   workflow_dispatch:
   push:
     branches: ["main", "master"]
 
+concurrency:
+  group: terminal-profile
+  cancel-in-progress: false
+
 jobs:
   generate-terminal:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       contents: write
 
@@ -35,6 +40,7 @@ jobs:
           git add assets/terminal-intro.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: update terminal profile [skip ci]"
+            git pull --rebase origin "${{ github.ref_name }}"
             git push
           else
             echo "No changes to commit"
